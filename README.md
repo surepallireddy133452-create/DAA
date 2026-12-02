@@ -108,6 +108,7 @@ ___Summary
         Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It selects edges in             increasing order of weight and adds them without forming cycles. It continues until all vertices are connected with minimum total cost.
         
 __Conclusion
+
         Kruskal's Algorithm is an efficient method for finding the Minimum Spanning Tree. It helps connect all vertices with the minimum possible cost without             creating cycles. It is widely used in network design, road construction, and communication systems.
 
 ##practical_11
